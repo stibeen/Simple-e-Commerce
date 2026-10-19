@@ -27,7 +27,7 @@ const cartContainer = document.querySelector(".cart-container");
 
 for (let x in products) { // display the name, price, and image in product list 
   prodNamesPara[x].textContent = products[x].name;
-  prodPricesPara[x].textContent = `$${products[x].price.toFixed(2)}`;
+  prodPricesPara[x].textContent = `P${products[x].price.toFixed(2)}`;
   prodImageImg[x].setAttribute("src", products[x].image);
 }
 
