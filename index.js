@@ -50,9 +50,10 @@ function updateCart() {
     const imgContainer = document.createElement("img");
     const nameContainer = document.createElement("p");
     const priceContainer = document.createElement("p");
-    const quantityContainer = document.createElement("p");
+    const quantityInput = document.createElement("input");
     const removeBtn = document.createElement("button");
 
+    // set quantityInput attribute to ('type','number') here
     imgContainer.src = product.image;
     imgContainer.style.width = "250px";
     imgContainer.style.height = "250px";
@@ -68,6 +69,7 @@ function updateCart() {
     cartContainer.appendChild(imgContainer);
     cartContainer.appendChild(nameContainer);
     cartContainer.appendChild(priceContainer);
+    cartContainer.appendChild(quantityInput)
     cartContainer.appendChild(removeBtn);
 
     total += product.price; // calculate total
