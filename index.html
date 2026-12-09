@@ -1,18 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BINI merch</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="images/COT.png" type="image/x-icon">
+    <link rel="shortcut icon" href="images/COT.png" disabled-icon">
     <style>
-        .product img{
+        .product img {
             width: 250px;
             height: 250px;
         }
     </style>
 </head>
+
 <body>
     <h1>Simple BINI e-Commerce Website</h1>
     <section class="product-listing">
@@ -23,18 +25,33 @@
                 <img class="product-image" alt="Product Image">
                 <p class="product-name">Product Name</p>
                 <p class="product-price">Product Price</p>
+                <div class="product-quantity">
+                    <button class="product-increment">-</button>
+                    <input class="product-quantity-display" disabled />
+                    <button class="product-decrement">+</button>
+                </div>
                 <button class="addToCartBtn">Add to Cart</button>
             </div>
             <div class="product">
                 <img class="product-image" alt="Product Image">
                 <p class="product-name">Product Name</p>
                 <p class="product-price">Product Price</p>
+                <div class="product-quantity">
+                    <button class="product-increment">-</button>
+                    <input class="product-quantity-display" disabled />
+                    <button class="product-decrement">+</button>
+                </div>
                 <button class="addToCartBtn">Add to Cart</button>
             </div>
             <div class="product">
                 <img class="product-image" alt="Product Image">
                 <p class="product-name">Product Name</p>
                 <p class="product-price">Product Price</p>
+                <div class="product-quantity">
+                    <button class="product-increment">-</button>
+                    <input class="product-quantity-display" disabled />
+                    <button class="product-decrement">+</button>
+                </div>
                 <button class="addToCartBtn">Add to Cart</button>
             </div>
         </div>
@@ -44,10 +61,11 @@
         <p class="total-display">P0.00</p>
         <hr><br>
         <div class="cart-container">
-            
+
         </div>
     </section>
 
     <script src="index.js"></script>
 </body>
+
 </html>

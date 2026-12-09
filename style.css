@@ -62,3 +62,10 @@ body{
 .remove-button:hover{
     background-color: #921111;
 }
+.product-quantity{
+    display: block;
+    margin-bottom: 5px;
+}
+.product-quantity-display{
+    width: 25px;
+}
